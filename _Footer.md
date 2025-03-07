@@ -1,0 +1,4 @@
+# Reglas del repositorio
+* Cada desarrollador debe trabajar en una rama titulada con su nombre y una referencia a la funcionalidad en la que esta trabajando, una vez terminado su trabajo debe hacer una pull request a la rama develop, el arquitecto revisara el código y que no haya errores de merge y aceptara el pull request.
+* Cada desarrollador tendrá detalladas las funcionalidades que debe implementar en el backlog del proyecto asociadas también al nombre clave que deben poner en el nombre de la rama.
+* El codigo que se vaya a subir debe estar bajo el estándar de laravel pint, de lo contrario github actions devolverá un error
