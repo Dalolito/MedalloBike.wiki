@@ -193,7 +193,7 @@
      ```
 
 3. **Responsabilidad del Archivo de Rutas**  
-   - El archivo de rutas **solo debe encargarse del nombramiento de la ruta**.  
+   - El archivo de rutas **solo debe encargarse del nombramiento de la ruta** y siempre debe llevar a un controlador.  
    - No debe realizar funciones adicionales como pasar variables o ejecutar lógica.
 
 4. **Rutas para Eliminación**  
