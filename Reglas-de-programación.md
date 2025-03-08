@@ -68,3 +68,47 @@
      ```php
      return view('view.name');
      ```
+# Reglas para Modelos
+
+## Buenas Prácticas en Modelos
+
+1. **Relación con Tablas**  
+   - Todas las tablas en la base de datos deben tener un **modelo relacionado**.  
+   - El modelo debe representar fielmente la estructura y lógica de la tabla correspondiente.
+
+2. **Documentación de Atributos**  
+   - Al principio de la clase modelo, se debe incluir un comentario que describa todos los atributos y su significado. Ejemplo:  
+     ```php
+     /**
+      * PRODUCT ATTRIBUTES
+      * $this->attributes['id'] - int - contiene la clave primaria del producto
+      * $this->attributes['title'] - string - contiene el título del producto
+      * $this->attributes['description'] - string - contiene la descripción del producto
+      */
+     ```
+
+3. **Uso de `$fillable`**  
+   - El modelo debe contar con una variable `protected $fillable` para definir los campos que pueden ser asignados masivamente. Ejemplo:  
+     ```php
+     protected $fillable = [
+         'title',
+         'description',
+     ];
+     ```
+
+4. **Funciones GET y SET**  
+   - Todos los atributos del modelo deben contar con una función **GET** y **SET**, excepto aquellos a los que se les asigna un valor automáticamente en la base de datos (por ejemplo, `id`). Ejemplo:  
+     ```php
+     public function getTitle(): string
+     {
+         return $this->attributes['title'];
+     }
+
+     public function setTitle(string $title): void
+     {
+         $this->attributes['title'] = $title;
+     }
+     ```
+
+
+
