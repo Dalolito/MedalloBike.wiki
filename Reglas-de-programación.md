@@ -169,13 +169,13 @@
    - Los mensajes deben definirse en los archivos de idioma dentro de `resources/lang`.  
    - Para llamar un mensaje en una vista Blade, se usa la función `__()`. Ejemplo:  
      ```blade
-     <p>{{ __('messages.user_created') }}</p>
+     <p>{{ __('messages.userCreated') }}</p>
      ```  
    - Ejemplo de archivo de idioma:  
      ```php
      // resources/lang/es/messages.php
      return [
-         'user_created' => 'Usuario creado exitosamente',
+         'userCreated' => 'Usuario creado exitosamente',
      ];
      ```
 
