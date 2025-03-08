@@ -109,6 +109,38 @@
          $this->attributes['title'] = $title;
      }
      ```
+# Reglas para las Rutas
+
+## Buenas Prácticas en la Definición de Rutas
+
+1. **Formato de Rutas**  
+   - Las rutas deben seguir el formato **string** para definir el controlador y el método. Ejemplo:  
+     ```php
+     Route::get('/', 'App\Http\Controllers\HomeController@index')->name('home.index');
+     ```
+
+2. **Evitar Repetición de Código**  
+   - Para evitar repetir código, se recomienda almacenar en una variable **string** la parte de la ruta que se repita en varias rutas. Ejemplo:  
+     ```php
+     $controllerRoute = 'App\Http\Controllers\HomeController';
+     Route::get('/', $controllerRoute . '@index')->name('home.index');
+     ```
+
+3. **Responsabilidad del Archivo de Rutas**  
+   - El archivo de rutas **solo debe encargarse del nombramiento de la ruta**.  
+   - No debe realizar funciones adicionales como pasar variables o ejecutar lógica.
+
+4. **Rutas para Eliminación**  
+   - Las rutas que lleven a un controlador con la función de eliminar (por ejemplo, `delete`) deben usar el método **`delete`**. Ejemplo:  
+     ```php
+     Route::delete('/delete/{id}', 'App\Http\Controllers\ProductController@delete')->name('product.delete');
+     ```
+
+5. **Rutas para Formularios**  
+   - Las rutas que vengan de formularios (por ejemplo, una ruta que lleve a un controlador `save`) deben usar el método **`post`**. Ejemplo:  
+     ```php
+     Route::post('/save', 'App\Http\Controllers\ProductController@save')->name('product.save');
+     ```
 
 
 
