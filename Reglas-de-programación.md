@@ -61,7 +61,7 @@
 
 4. **Responsabilidad del Controlador**  
    - El controlador debe funcionar **únicamente como un intermediario** entre la vista y las demás aplicaciones.  
-   - Acciones como consultas MySQL o verificación de datos **no deben realizarse directamente en el controlador**. Estas acciones deben llamarse desde el controlador, pero implementarse en otros componentes (por ejemplo, servicios o repositorios).
+   - Acciones como consultas MySQL o verificación de datos **no deben realizarse directamente en el controlador**. Estas acciones deben llamarse desde el controlador, pero implementarse en otros componentes (por ejemplo, modelos o requests).
 
 5. **Llamado Estándar de Vistas**  
    - La forma estándar para llamar una vista en este proyecto es:  
