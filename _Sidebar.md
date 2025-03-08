@@ -18,4 +18,3 @@
 
 ## Recursos Adicionales
 * [Documentación de Laravel](https://laravel.com/docs)
-* [Guía de Git y GitHub](https://github.com/Dalolito/MedalloBike/wiki/Guía-de-Git-y-GitHub)
