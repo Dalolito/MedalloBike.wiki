@@ -9,7 +9,7 @@
 
 ## Guías y Estándares
 ### Guía de Estilo de Programación
-* [Guía de Laravel Pint](https://github.com/Dalolito/MedalloBike/wiki/Guía-de-estilo-de-programación)
+* [Guía de Laravel Pint](https://github.com/Dalolito/MedalloBike/wiki/Laravel-Pint)
 
 ### Reglas de Programación y Desarrollo
 * [Guía de reglas de programación y desarrollo para el proyecto](https://github.com/Dalolito/MedalloBike/wiki/Reglas-de-programación)
