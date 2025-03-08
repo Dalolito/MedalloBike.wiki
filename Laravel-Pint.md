@@ -1,10 +1,3 @@
-## Índice
-- [¿Qué es Laravel Pint?](#qué-es-laravel-pint)
-- [Requisitos previos para Laravel Pint](#requisitos-previos-para-laravel-pint)
-- [¿Cómo instalar y usar Laravel Pint?](#cómo-instalar-y-usar-laravel-pint)
-- [Para este proyecto](#para-este-proyecto)
-
----
 
 ## ¿Qué es Laravel Pint?
 [Laravel Pint](https://github.com/laravel/pint) es una herramienta de formateo de código basada en **PHP-CS-Fixer**. Sirve para aplicar automáticamente estándares de codificación en proyectos Laravel y PHP.
