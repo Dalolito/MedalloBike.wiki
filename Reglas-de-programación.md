@@ -22,6 +22,72 @@
    - Cada desarrollador tendrá asignadas las funcionalidades que debe implementar en el **Backlog del Proyecto**.  
    - Estas tareas estarán asociadas a un nombre clave que debe utilizarse en el nombre de la rama para mantener la trazabilidad.
 
+# Reglas Generales para Todo el Código
+
+## Buenas Prácticas en el Código
+
+1. **Uso de Getters y Setters**  
+   - Todos los llamados a un atributo de un modelo deben realizarse mediante **getters y setters** en cualquier parte del proyecto.  
+   - Ejemplo:  
+     ```php
+     // Correcto
+     $productName = $product->getTitle();
+
+     // Incorrecto
+     $productName = $product->title;
+     ```
+
+2. **Nombramiento de Variables**  
+   - El nombramiento de variables debe seguir el formato **PascalCase**.  
+   - Ejemplo:  
+     ```php
+     $productName = 'Laptop';
+     $userAge = 25;
+     ```  
+   - [Documentación sobre PascalCase](#) *(enlace pendiente)*.
+
+3. **Nombramiento de Carpetas y Archivos en Views**  
+   - Las carpetas y archivos en `resources/views` deben nombrarse en **singular** y en **minúsculas**.  
+   - Ejemplo:  
+     ```
+     resources/views/product/show.blade.php
+     ```
+
+4. **Nombramiento de Archivos para Controladores y Factories**  
+   - Los archivos de controladores y factories deben nombrarse con la **primera letra en mayúscula** y hacer referencia al modelo o componente.  
+   - Ejemplo:  
+     ```
+     app/Http/Controllers/ProductController.php
+     database/factories/UserFactory.php
+     ```
+
+5. **Evitar Repetición de Nombres**  
+   - Los archivos dentro de carpetas de vistas **no deben repetir el nombre de la carpeta**.  
+   - Ejemplo:  
+     ```
+     // Correcto
+     resources/views/product/add.blade.php
+
+     // Incorrecto
+     resources/views/product/addProduct.blade.php
+     ```  
+   - Las funciones dentro de modelos y controladores **no deben repetir el nombre de la clase**.  
+   - Ejemplo:  
+     ```php
+     // Correcto
+     public function show(): View
+     {
+         // Lógica de la función
+     }
+
+     // Incorrecto
+     public function showProduct(): View
+     {
+         // Lógica de la función
+     }
+     ```
+
+
 # Reglas para Controladores
 
 ## Buenas Prácticas en Controladores
@@ -192,5 +258,4 @@
      </div>
      ```
 
---
 
