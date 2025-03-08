@@ -44,7 +44,7 @@
      $productName = 'Laptop';
      $userAge = 25;
      ```  
-   - [Documentación sobre PascalCase](#) *(enlace pendiente)*.
+   - [Documentación sobre PascalCase](https://pascal-case.com).
 
 3. **Nombramiento de Carpetas y Archivos en Views**  
    - Las carpetas y archivos en `resources/views` deben nombrarse en **singular** y en **minúsculas**.  
