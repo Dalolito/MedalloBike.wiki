@@ -141,6 +141,56 @@
      ```php
      Route::post('/save', 'App\Http\Controllers\ProductController@save')->name('product.save');
      ```
+# Reglas para las Vistas
 
+## Buenas Prácticas en las Vistas
 
+1. **Formato de las Vistas**  
+   - Todas las vistas deben estar en formato **`.blade.php`**.  
+   - Ejemplo: `resources/views/home.blade.php`.
+
+2. **Extensión del Layout**  
+   - Todas las vistas deben extender del layout principal **`app.blade.php`**.  
+   - Ejemplo:  
+     ```blade
+     @extends('layouts.app')
+
+     @section('content')
+         <!-- Contenido de la vista -->
+     @endsection
+     ```
+
+3. **Evitar Lógica en las Vistas**  
+   - No se debe usar **lenguaje PHP** (como consultas MySQL o lógica compleja) dentro de las vistas.  
+   - La lógica debe manejarse en los controladores, servicios o repositorios.
+
+4. **Localización de Textos**  
+   - No se debe "quemar" texto directamente en las vistas. En su lugar, se debe utilizar el sistema de **localización** de Laravel.  
+   - Los mensajes deben definirse en los archivos de idioma dentro de `resources/lang`.  
+   - Para llamar un mensaje en una vista Blade, se usa la función `__()`. Ejemplo:  
+     ```blade
+     <p>{{ __('messages.user_created') }}</p>
+     ```  
+   - Ejemplo de archivo de idioma:  
+     ```php
+     // resources/lang/es/messages.php
+     return [
+         'user_created' => 'Usuario creado exitosamente',
+     ];
+     ```
+
+5. **Identación en HTML**  
+   - Para el código HTML en las vistas, se debe usar un **identado de dos espacios**.  
+   - Ejemplo:  
+     ```blade
+     <div>
+       <p>{{ __('messages.welcome') }}</p>
+       <ul>
+         <li>Item 1</li>
+         <li>Item 2</li>
+       </ul>
+     </div>
+     ```
+
+--
 
