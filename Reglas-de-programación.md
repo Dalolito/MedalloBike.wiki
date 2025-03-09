@@ -86,6 +86,8 @@
          // Lógica de la función
      }
      ```
+6. **No importar nada que no se vaya a utilizar en una clase**
+  - En general no debe haber ninguna importación/use que no se este utilizando dentro del mismo archivo, esto para mejorar la eficiencia. 
 
 
 # Reglas para Controladores
