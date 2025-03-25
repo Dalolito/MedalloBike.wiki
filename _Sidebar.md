@@ -5,6 +5,7 @@
 ## Entregables
 * [Entregable 1: Definición de proyecto, modelos y arquitecturas](https://github.com/Dalolito/MedalloBike/wiki/Entregable-1)
 * [Funcionalidades Interesantes](https://github.com/Dalolito/MedalloBike/wiki/Funcionalidades-Interesantes)
+* [Pantallazos](https://github.com/Dalolito/MedalloBike/wiki/Pantallazos)
 
 ---
 
