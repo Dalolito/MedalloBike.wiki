@@ -4,7 +4,7 @@
  
 ![Tienda de Bicicletas (1)](https://github.com/user-attachments/assets/b3a8eaf1-da37-41bf-8a07-639ece6d57cf)
 
-## About the project
+## Sobre el proyecto
 
 MedalloBike es una tienda en línea creada para entusiastas del ciclismo, que ofrece una amplia gama de bicicletas, repuestos, ropa y accesorios. Además de productos especializados, la plataforma cuenta con una herramienta interactiva para descubrir rutas ciclistas por Medellín, perfectas para entrenar o explorar la ciudad sobre dos ruedas.
 
