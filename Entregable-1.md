@@ -6,8 +6,18 @@
 
 ## About the project
 
-MedalloBike is an online store created for cycling enthusiasts, offering a wide range of bikes, spare parts, clothing, and accessories. In addition to specialized products, the platform features an interactive tool to discover cycling routes across Medellín, perfect for training or exploring the city on two wheels.
+MedalloBike es una tienda en línea creada para entusiastas del ciclismo, que ofrece una amplia gama de bicicletas, repuestos, ropa y accesorios. Además de productos especializados, la plataforma cuenta con una herramienta interactiva para descubrir rutas ciclistas por Medellín, perfectas para entrenar o explorar la ciudad sobre dos ruedas.
 
-The main actors involved are all cycling enthusiasts who wish to access quality gear and explore new riding experiences.
+Los principales actores involucrados son todos entusiastas del ciclismo que desean acceder a equipamiento de calidad y explorar nuevas experiencias de conducción.
 
-This proposal seeks to bring together everything a cyclist needs in one place, encouraging an active, connected community and promoting well-being through sports.
+Esta propuesta busca reunir en un solo lugar todo lo que un ciclista necesita, fomentando una comunidad activa y conectada, y promoviendo el bienestar a través del deporte.
+
+## Diagrama de arquitectura
+
+![Client (1)](https://github.com/user-attachments/assets/0c615a4d-6bdc-405c-acfb-ebec332a67d3)
+
+
+
+
+
+
