@@ -12,6 +12,10 @@ Los principales actores involucrados son todos entusiastas del ciclismo que dese
 
 Esta propuesta busca reunir en un solo lugar todo lo que un ciclista necesita, fomentando una comunidad activa y conectada, y promoviendo el bienestar a través del deporte.
 
+##Diagrama de clases
+
+![image](https://github.com/user-attachments/assets/9e7909d9-e321-4413-9fa7-ad326faec2ac)
+
 ## Diagrama de arquitectura
 
 ![Client (1)](https://github.com/user-attachments/assets/e013e113-c4a3-4355-88de-8f910e969e82)
