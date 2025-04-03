@@ -14,7 +14,7 @@ Esta propuesta busca reunir en un solo lugar todo lo que un ciclista necesita, f
 
 ## Diagrama de clases
 
-![image](https://github.com/user-attachments/assets/1c9fe654-cd11-4158-a818-7eb63785ae12)
+![image](https://github.com/user-attachments/assets/7a8bcf7a-d8a0-484a-8ba3-e5f2bdea6d6e)
 
 ## Diagrama de arquitectura
 
