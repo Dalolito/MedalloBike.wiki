@@ -27,75 +27,6 @@
 4. **Backlog y Asignaciones**  
    - Cada desarrollador tendrá asignadas las funcionalidades que debe implementar en el **Backlog del Proyecto**.  
 
-# Reglas Generales para Todo el Código
-
-## Buenas Prácticas en el Código
-
-1. **Uso de Getters y Setters**  
-   - Todos los llamados a un atributo de un modelo deben realizarse mediante **getters y setters** en cualquier parte del proyecto.  
-   - Ejemplo:  
-     ```php
-     // Correcto
-     $productName = $product->getTitle();
-
-     // Incorrecto
-     $productName = $product->title;
-     ```
-
-2. **Nombramiento de Variables**  
-   - El nombramiento de variables debe seguir el formato **camelCase**.  
-   - Ejemplo:  
-     ```php
-     $productName = 'Laptop';
-     $userAge = 25;
-     ```
-
-3. **Nombramiento de Carpetas y Archivos en Views**  
-   - Las carpetas y archivos en `resources/views` deben nombrarse en **singular** y en **minúsculas**.  
-   - Ejemplo:  
-     ```
-     resources/views/product/show.blade.php
-     ```
-
-4. **Nombramiento de Archivos para Controladores y Factories**  
-   - Los archivos de controladores y factories deben nombrarse con la **primera letra en mayúscula** y hacer referencia al modelo o componente.  
-   - Ejemplo:  
-     ```
-     app/Http/Controllers/ProductController.php
-     database/factories/UserFactory.php
-     ```
-
-5. **Evitar Repetición de Nombres**  
-   - Los archivos dentro de carpetas de vistas **no deben repetir el nombre de la carpeta**.  
-   - Ejemplo:  
-     ```
-     // Correcto
-     resources/views/product/add.blade.php
-
-     // Incorrecto
-     resources/views/product/addProduct.blade.php
-     ```  
-   - Las funciones dentro de modelos y controladores **no deben repetir el nombre de la clase**.  
-   - Ejemplo:  
-     ```php
-     // Correcto
-     public function show(): View
-     {
-         // Lógica de la función
-     }
-
-     // Incorrecto
-     public function showProduct(): View
-     {
-         // Lógica de la función
-     }
-     ```
-6. **No importar nada que no se vaya a utilizar en un archivo**
-   - En general no debe haber ninguna importación/use que no se este utilizando dentro del mismo archivo, esto para mejorar la eficiencia. 
-
-7. **No usar lógica reutilizable en controladores**
-   - No definir lógica reutilizable en los controladores; si es necesario, usar clases de utilidades.
-
 # Reglas para Controladores
 
 ## Buenas Prácticas en Controladores
@@ -145,6 +76,37 @@
 
 6. **No usar echo o dd() en métodos**
    - No utilizar `echo` ni `dd()` en los métodos de los controladores.
+
+7. **Nombramiento de Variables**  
+   - El nombramiento de variables debe seguir el formato **camelCase**.  
+   - Ejemplo:  
+     ```php
+     $productName = 'Laptop';
+     $userAge = 25;
+     ```
+
+8. **Evitar Repetición de Nombres en Funciones**  
+   - Las funciones dentro de controladores **no deben repetir el nombre de la clase**.  
+   - Ejemplo:  
+     ```php
+     // Correcto
+     public function show(): View
+     {
+         // Lógica de la función
+     }
+
+     // Incorrecto
+     public function showProduct(): View
+     {
+         // Lógica de la función
+     }
+     ```
+
+9. **No importar nada que no se vaya a utilizar**
+   - En general no debe haber ninguna importación/use que no se esté utilizando dentro del mismo archivo, esto para mejorar la eficiencia. 
+
+10. **No usar lógica reutilizable en controladores**
+    - No definir lógica reutilizable en los controladores; si es necesario, usar clases de utilidades.
 
 # Reglas para Modelos
 
@@ -248,6 +210,28 @@
      }
      ```
 
+8. **Uso de Getters y Setters**  
+   - Todos los llamados a un atributo de un modelo deben realizarse mediante **getters y setters** en cualquier parte del proyecto.  
+   - Ejemplo:  
+     ```php
+     // Correcto
+     $productName = $product->getTitle();
+
+     // Incorrecto
+     $productName = $product->title;
+     ```
+
+9. **Nombramiento de Variables**  
+   - El nombramiento de variables debe seguir el formato **camelCase**.  
+   - Ejemplo:  
+     ```php
+     $productName = 'Laptop';
+     $userAge = 25;
+     ```
+
+10. **No importar nada que no se vaya a utilizar**
+    - En general no debe haber ninguna importación/use que no se esté utilizando dentro del mismo archivo, esto para mejorar la eficiencia.
+
 # Reglas para las Rutas
 
 ## Buenas Prácticas en la Definición de Rutas
@@ -284,6 +268,9 @@
 6. **Organización de Rutas por Grupos**
    - Cada grupo de rutas debe estar en un archivo separado.
 
+7. **No importar nada que no se vaya a utilizar**
+   - En general no debe haber ninguna importación/use que no se esté utilizando dentro del mismo archivo, esto para mejorar la eficiencia.
+
 # Reglas para las Vistas
 
 ## Buenas Prácticas en las Vistas
@@ -304,12 +291,12 @@
      @endsection
      ```
 
-4. **Evitar Lógica en las Vistas**  
+3. **Evitar Lógica en las Vistas**  
    - No se debe usar **lenguaje PHP** (como consultas MySQL o lógica compleja) dentro de las vistas.  
    - No abrir y cerrar etiquetas PHP en las vistas.
    - La lógica debe manejarse en los controladores, servicios o repositorios.
 
-5. **Localización de Textos**  
+4. **Localización de Textos**  
    - No se debe "quemar" texto directamente en las vistas. En su lugar, se debe utilizar el sistema de **localización** de Laravel.  
    - Los mensajes deben definirse en los archivos de idioma dentro de `resources/lang`.  
    - Para llamar un mensaje en una vista Blade, se usa la función `__()`. Ejemplo:  
@@ -325,7 +312,7 @@
      ```
    - Excepción: No es necesario usar localización para información extraída de variables/objetos.
 
-6. **Identación en HTML**  
+5. **Identación en HTML**  
    - Para el código HTML en las vistas, se debe usar un **identado de cuatro espacios**.  
    - Ejemplo:  
      ```blade
@@ -336,4 +323,35 @@
          <li>Item 2</li>
        </ul>
      </div>
+     ```
+
+6. **Nombramiento de Carpetas y Archivos en Views**  
+   - Las carpetas y archivos en `resources/views` deben nombrarse en **singular** y en **minúsculas**.  
+   - Ejemplo:  
+     ```
+     resources/views/product/show.blade.php
+     ```
+
+7. **Evitar Repetición de Nombres**  
+   - Los archivos dentro de carpetas de vistas **no deben repetir el nombre de la carpeta**.  
+   - Ejemplo:  
+     ```
+     // Correcto
+     resources/views/product/add.blade.php
+
+     // Incorrecto
+     resources/views/product/addProduct.blade.php
+     ```
+
+8. **No importar nada que no se vaya a utilizar**
+   - En general no debe haber ninguna importación/use que no se esté utilizando dentro del mismo archivo, esto para mejorar la eficiencia.
+
+# Reglas para Archivos
+
+1. **Nombramiento de Archivos para Controladores y Factories**  
+   - Los archivos de controladores y factories deben nombrarse con la **primera letra en mayúscula** y hacer referencia al modelo o componente.  
+   - Ejemplo:  
+     ```
+     app/Http/Controllers/ProductController.php
+     database/factories/UserFactory.php
      ```
