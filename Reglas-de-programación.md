@@ -269,8 +269,8 @@
 2. **Evitar Repetición de Código**  
    - Para evitar repetir código, se recomienda almacenar en una variable **string** la parte de la ruta que se repita en varias rutas. Ejemplo:  
      ```php
-     $controllerRoute = 'App\Http\Controllers\HomeController';
-     Route::get('/', $controllerRoute . '@index')->name('home.index');
+     $homeControllerRoute = 'App\Http\Controllers\HomeController';
+     Route::get('/', $homeControllerRoute . '@index')->name('home.index');
      ```
 
 3. **Responsabilidad del Archivo de Rutas**  
@@ -288,11 +288,7 @@
      ```php
      Route::post('/save', 'App\Http\Controllers\ProductController@save')->name('product.save');
      ```
-
-6. **Organización de Rutas por Grupos**
-   - Cada grupo de rutas debe estar en un archivo separado.
-
-7. **No importar nada que no se vaya a utilizar**
+6. **No importar nada que no se vaya a utilizar**
    - En general no debe haber ninguna importación/use que no se esté utilizando dentro del mismo archivo, esto para mejorar la eficiencia.
 
 # Reglas para las Vistas
