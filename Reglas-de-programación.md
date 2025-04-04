@@ -74,8 +74,8 @@
      return view('view.name');
      ```
 
-6. **No usar echo o dd() en métodos**
-   - No utilizar `echo` ni `dd()` en los métodos de los controladores.
+6. **No dejar echo o dd() en la versión final del codigo de los métodos**
+   - No debe `echo` ni `dd()` cuando se haga pull request de la rama en los métodos de los controladores.
 
 7. **Nombramiento de Variables**  
    - El nombramiento de variables debe seguir el formato **camelCase**.  
@@ -184,12 +184,12 @@
    - Crear getters para `created_at` y `updated_at`.
    - Ejemplo:
      ```php
-     public function getCreatedAt()
+     public function getCreatedAt(): void
      {
          return $this->attributes['created_at'];
      }
      
-     public function getUpdatedAt()
+     public function getUpdatedAt(): void
      {
          return $this->attributes['updated_at'];
      }
@@ -197,17 +197,41 @@
 
 7. **Relaciones entre Modelos**
    - Si el modelo está relacionado con otros modelos, implementar funciones BelongsTo y HasMany para acceder a los objetos relacionados.
+   - Todas las funciones de relación deben tener el tipado de retorno correspondiente (HasMany, BelongsTo, etc.).
+   - Para cada relación, se debe implementar un getter y setter correspondiente.
    - Ejemplo:
      ```php
-     public function reviews()
+     // Definición de la relación
+     public function reviews(): HasMany
      {
-         return $this->hasMany(Review::class);
+       return $this->hasMany(Review::class);
      }
-     
-     public function category()
+
+     public function category(): BelongsTo
      {
-         return $this->belongsTo(Category::class);
+       return $this->belongsTo(Category::class);
      }
+
+     // Getters y setters para las relaciones
+     public function getReviews(): Collection
+     {
+       return $this->reviews;
+     }
+
+    public function setReviews(Collection $reviews): void
+    {
+      $this->reviews = $reviews;
+    }
+
+    public function getCategory(): Category
+    {
+      return $this->category;
+    }
+
+    public function setCategory(Category $category): void
+    {
+      $this->category = $category;
+    }
      ```
 
 8. **Uso de Getters y Setters**  
