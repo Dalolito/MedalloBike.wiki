@@ -7,12 +7,19 @@ Laravel Pint es una herramienta de formateo de código basada en PHP-CS-Fixer qu
 ```bash
 # Para analizar el código sin modificarlo
 ./vendor/bin/pint --test
+```
 
+```bash
 # Para aplicar el formato automáticamente
 ./vendor/bin/pint
+```
 
+```bash
 # Para formatear archivos o carpetas específicas
 ./vendor/bin/pint ruta/al/archivo.php
+```
+
+```bash
 ./vendor/bin/pint ruta/a/la/carpeta
 ```
 
