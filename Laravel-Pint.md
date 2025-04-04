@@ -1,15 +1,23 @@
+# Guía de Laravel Pint
 
 ## ¿Qué es Laravel Pint?
-[Laravel Pint](https://github.com/laravel/pint) es una herramienta de formateo de código basada en **PHP-CS-Fixer**. Sirve para aplicar automáticamente estándares de codificación en proyectos Laravel y PHP.
-##Requisitos previos para laravel Pint
-- Tener un proyecto Laravel instalado.
-- PHP 8.0 o superior.
-- Tener instalado Composer: [Instalar composer si no lo tienes](https://getcomposer.org/download/)
-## ¿Como instalar y usar Laravel Pint?
-- Utiliza el conmando: composer require laravel/pint --dev
-- Para analizar el código sin modificarlo: ./vendor/bin/pint --test
-- Para aplicar el formato automáticamente: ./vendor/bin/pint
-- Para formatear un archivo o carpeta específica: ./vendor/bin/pint ruta/al/archivo.php
-                                                  ./vendor/bin/pint ruta/a/la/carpeta
-## Para este proyecto
-Para este proyecto es obligatorio que el código que se vaya a subir al repositorio este validado bajo todos los estandares de laravel pint. Al intentar hacer push github actions ejecutara pint en el repositorio y si no esta bajo los estándares no se podrá subir el codigo.
+Laravel Pint es una herramienta de formateo de código basada en PHP-CS-Fixer que aplica automáticamente estándares de codificación en proyectos Laravel y PHP.
+
+## ¿Cómo usarlo?
+```bash
+# Para analizar el código sin modificarlo
+./vendor/bin/pint --test
+
+# Para aplicar el formato automáticamente
+./vendor/bin/pint
+
+# Para formatear archivos o carpetas específicas
+./vendor/bin/pint ruta/al/archivo.php
+./vendor/bin/pint ruta/a/la/carpeta
+```
+
+## ¿Cuándo usarlo?
+Debes ejecutar Laravel Pint en tu rama local para todos los archivos **antes de crear un Pull Request**. Esto asegurará que tu código cumpla con los estándares del proyecto.
+
+## Importante
+Es obligatorio que el código cumpla con los estándares de Laravel Pint antes de ser enviado al repositorio. Si no se ejecuta correctamente, GitHub Actions rechazará automáticamente tu Pull Request.
