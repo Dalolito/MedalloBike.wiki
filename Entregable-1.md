@@ -18,7 +18,8 @@ Esta propuesta busca reunir en un solo lugar todo lo que un ciclista necesita, f
 
 ## Diagrama de arquitectura
 
-![diagramaArquitectura](https://github.com/user-attachments/assets/1ddc2f99-ba17-48df-b317-e5a7e3a2bf94)
+![Client (4)](https://github.com/user-attachments/assets/801d22bb-1b83-4ecb-bb32-0142859eaf61)
+
 
 
 
