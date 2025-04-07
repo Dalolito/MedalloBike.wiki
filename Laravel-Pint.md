@@ -26,5 +26,5 @@ Laravel Pint es una herramienta de formateo de código basada en PHP-CS-Fixer qu
 ## ¿Cuándo usarlo?
 Debes ejecutar Laravel Pint en tu rama local para todos los archivos **antes de crear un Pull Request**. Esto asegurará que tu código cumpla con los estándares del proyecto.
 
-## Importante
+## ⚠️ Importante
 Es obligatorio que el código cumpla con los estándares de Laravel Pint antes de ser enviado al repositorio. Si no se ejecuta correctamente, GitHub Actions rechazará automáticamente tu Pull Request.
