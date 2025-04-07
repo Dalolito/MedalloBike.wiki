@@ -1,5 +1,3 @@
-# 🚲 Bienvenidos a MedalloBike
-
 **MedalloBike** es una tienda online pensada para los amantes del ciclismo.  
 Aquí podrás descubrir, explorar y comprar todo lo que necesitas para tu próxima aventura en bicicleta.
 
