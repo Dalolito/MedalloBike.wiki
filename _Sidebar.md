@@ -1,4 +1,4 @@
-## [Home](https://github.com/Dalolito/MedalloBike/wiki)
+## [Inicio](https://github.com/Dalolito/MedalloBike/wiki)
 
 ---
 
