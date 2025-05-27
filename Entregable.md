@@ -24,7 +24,7 @@ Esta propuesta busca reunir en un solo lugar todo lo que un ciclista necesita, f
 # Entregable 2
 
 ## Diagrama de clases
-![image](https://github.com/user-attachments/assets/1ea45fcd-5938-4f17-937f-7f9c011206a8)
+![image](https://github.com/user-attachments/assets/ea99c837-5da8-4b54-8136-ff503844b867)
 ## Diagrama de arquitectura general
 ![image](https://github.com/user-attachments/assets/8b614879-3351-4361-8456-7a2f027d19de)
 ## Comunicación entre controladores y vistas
