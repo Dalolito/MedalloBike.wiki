@@ -26,7 +26,7 @@ Esta propuesta busca reunir en un solo lugar todo lo que un ciclista necesita, f
 ## Diagrama de clases
 ![image](https://github.com/user-attachments/assets/1ea45fcd-5938-4f17-937f-7f9c011206a8)
 ## Diagrama de arquitectura general
-![image](https://github.com/user-attachments/assets/f993d7c2-2735-4653-a502-405583448c71)
+![image](https://github.com/user-attachments/assets/87caf6d2-dfd8-4ee6-868b-0a6b7a0c2f1f)
 ## Comunicación entre controladores y vistas
 ![image](https://github.com/user-attachments/assets/dc306168-299b-4949-9611-131b5ad310dc)
 ## Comunicación entre controladores y modelos
