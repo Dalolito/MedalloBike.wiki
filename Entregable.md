@@ -28,6 +28,8 @@ Esta propuesta busca reunir en un solo lugar todo lo que un ciclista necesita, f
 ![image](https://github.com/user-attachments/assets/dc306168-299b-4949-9611-131b5ad310dc)
 ## Comunicación entre controladores y modelos
 ![image](https://github.com/user-attachments/assets/681615f6-4acf-4973-8c57-11d0c50794b9)
+## Diagrama de clases
+![image](https://github.com/user-attachments/assets/1ea45fcd-5938-4f17-937f-7f9c011206a8)
 
 
 
